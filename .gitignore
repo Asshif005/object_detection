@@ -1,0 +1,8 @@
+*.pt
+*.zip
+*.avi
+runs/
+my_model/
+__pycache__/
+*.pyc
+venv/
